@@ -1,6 +1,6 @@
 # Student Record Management System
 
-A simple web application built with **Java**, **HTML** and **CSS** (no frameworks, no external libraries).
+A student record keeping application for colleges and schools, built with **Java**, **HTML** and **CSS** (no frameworks, no external libraries).
 
 ## Features
 - Add, edit and delete student records
